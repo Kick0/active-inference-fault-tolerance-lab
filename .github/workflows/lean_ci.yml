@@ -1,0 +1,21 @@
+name: Lean 4 Formal Verification CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    name: Build & Verify ActiveInference Proofs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build and verify Lean 4 formalization
+        uses: leanprover/lean-action@v1
+        with:
+          use-mathlib-cache: "true"
