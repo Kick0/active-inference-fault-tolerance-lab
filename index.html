@@ -810,22 +810,56 @@
       .transport-cluster {
         align-items: flex-start;
       }
+      .top-nav {
+        padding: 8px 10px;
+      }
       .top-nav-inner {
         flex-direction: column;
         align-items: stretch;
         gap: 8px;
       }
+      .brand-badge {
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
       .nav-links {
+        width: 100%;
         display: grid;
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 6px;
       }
       .nav-link {
-        font-size: 11.5px;
+        display: block;
+        min-width: 0;
+        text-align: center;
+        font-size: 0.72rem;
         padding: 6px 6px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
       }
       .toggle-strip {
         grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nav-links {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 5px;
+      }
+      .nav-link {
+        display: block;
+        min-width: 0;
+        text-align: center;
+        padding: 5px 5px;
+        font-size: 0.72rem;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
       }
     }
 
@@ -865,10 +899,12 @@
         <span>AIC // FDIE FAULT-TOLERANCE LAB</span>
       </a>
       <div class="nav-links" id="suiteNavLinks">
-        <a href="index.html" class="nav-link active" id="navMasterLab" aria-current="page">30-Stage Master Lab</a>
-        <a href="drone.html" class="nav-link" id="navDrone">Phase VII: 2D Drone</a>
-        <a href="agentic_sandbox.html" class="nav-link" id="navAgentic">Phase VIII: Agentic Watchdog</a>
-        <a href="proofs.html" class="nav-link" id="navProofs">Lean 4 Proofs &amp; Audio</a>
+        <a href="index.html" class="nav-link active" id="navMasterLab" aria-current="page">1. 30-Stage Lab</a>
+        <a href="drone.html" class="nav-link" id="navDrone">2. 2D Drone FDIE</a>
+        <a href="agentic_sandbox.html" class="nav-link" id="navAgentic">3. Agentic &amp; Astra Watchdog</a>
+        <a href="world_governor.html" class="nav-link" id="navWorldGov">4. World-Model Governor v2</a>
+        <a href="proofs.html" class="nav-link" id="navProofs">5. Interactive ODE &amp; Lean 4</a>
+        <a href="paper.html" class="nav-link" id="navPaper">6. Scientific Paper &amp; Audio Guide</a>
       </div>
     </div>
   </nav>

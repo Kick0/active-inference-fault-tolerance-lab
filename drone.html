@@ -573,6 +573,11 @@
       .top-nav {
         padding: 0.5rem 0.65rem;
       }
+      .brand-lockup {
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
       .nav-links {
         width: 100%;
         display: grid;
@@ -580,11 +585,14 @@
         gap: 0.35rem;
       }
       .nav-link {
+        display: block;
+        min-width: 0;
         text-align: center;
-        padding: 0.38rem 0.35rem;
+        padding: 0.36rem 0.35rem;
         font-size: 0.72rem;
         overflow: hidden;
         text-overflow: ellipsis;
+        white-space: nowrap;
       }
       .page-shell {
         padding: 0.65rem;
@@ -624,10 +632,12 @@
         <span>AIC Fault-Tolerance Lab</span>
       </a>
       <div class="nav-links">
-        <a href="index.html" class="nav-link">30-Stage Master Lab</a>
-        <a href="drone.html" class="nav-link active" aria-current="page">Phase VII: 2D Drone</a>
-        <a href="agentic_sandbox.html" class="nav-link">Phase VIII: Agentic Watchdog</a>
-        <a href="proofs.html" class="nav-link">Lean 4 Proofs &amp; Audio</a>
+        <a href="index.html" class="nav-link">1. 30-Stage Lab</a>
+        <a href="drone.html" class="nav-link active" aria-current="page">2. 2D Drone FDIE</a>
+        <a href="agentic_sandbox.html" class="nav-link">3. Agentic &amp; Astra Watchdog</a>
+        <a href="world_governor.html" class="nav-link">4. World-Model Governor v2</a>
+        <a href="proofs.html" class="nav-link">5. Interactive ODE &amp; Lean 4</a>
+        <a href="paper.html" class="nav-link">6. Scientific Paper &amp; Audio Guide</a>
       </div>
     </div>
   </nav>

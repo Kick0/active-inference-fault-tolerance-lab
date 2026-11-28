@@ -1036,16 +1036,21 @@
       .nav-links {
         width: 100%;
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 0.32rem;
       }
       .nav-link {
-        justify-content: center;
+        display: block;
+        min-width: 0;
+        text-align: center;
         padding: 0.34rem 0.35rem;
-        font-size: 0.73rem;
+        font-size: 0.72rem;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
       }
       .audio-sticky-bar {
-        top: 98px;
+        top: 126px;
       }
       .audio-bar-inner {
         padding: 0.45rem 0.65rem;
@@ -1065,7 +1070,7 @@
         padding: 0.95rem 0.85rem;
       }
       .proof-section {
-        scroll-margin-top: 175px;
+        scroll-margin-top: 205px;
       }
       .canvas-box {
         height: 255px;
@@ -1086,10 +1091,12 @@
         <span class="brand-sub">Lean 4 + RK4</span>
       </div>
       <div class="nav-links">
-        <a class="nav-link" href="index.html">30-Stage Master Lab</a>
-        <a class="nav-link" href="drone.html">Phase VII: 2D Drone</a>
-        <a class="nav-link" href="agentic_sandbox.html">Phase VIII: Agentic Watchdog</a>
-        <a class="nav-link active" href="proofs.html" aria-current="page">Lean 4 Proofs &amp; Audio</a>
+        <a class="nav-link" href="index.html">1. 30-Stage Lab</a>
+        <a class="nav-link" href="drone.html">2. 2D Drone FDIE</a>
+        <a class="nav-link" href="agentic_sandbox.html">3. Agentic &amp; Astra Watchdog</a>
+        <a class="nav-link" href="world_governor.html">4. World-Model Governor v2</a>
+        <a class="nav-link active" href="proofs.html" aria-current="page">5. Interactive ODE &amp; Lean 4</a>
+        <a class="nav-link" href="paper.html">6. Scientific Paper &amp; Audio Guide</a>
       </div>
     </div>
   </nav>

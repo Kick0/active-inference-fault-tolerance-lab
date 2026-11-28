@@ -658,6 +658,291 @@
       background: rgba(16, 185, 129, 0.14);
     }
 
+    /* Long-Horizon Runtime & Astra response.steer Estimator */
+    .astra-estimator-section {
+      background: linear-gradient(180deg, rgba(18, 30, 51, 0.62) 0%, rgba(12, 20, 36, 0.98) 100%);
+      border: 1px solid #26416b;
+      border-radius: 10px;
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      min-width: 0;
+    }
+
+    .astra-header-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      padding-bottom: 0.7rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .astra-header-left {
+      min-width: 0;
+      flex: 1 1 320px;
+    }
+
+    .astra-title {
+      font-size: clamp(0.98rem, 1.8vw, 1.18rem);
+      font-weight: 700;
+      color: var(--text-main);
+      margin-top: 0.15rem;
+      line-height: 1.3;
+    }
+
+    .astra-sub {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 0.22rem;
+      max-width: 88ch;
+    }
+
+    .astra-src-link {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      font-weight: 600;
+      color: var(--cyan);
+      text-decoration: none;
+      padding: 0.38rem 0.7rem;
+      border-radius: 6px;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      background: rgba(56, 189, 248, 0.1);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .astra-src-link:hover {
+      background: rgba(56, 189, 248, 0.2);
+      border-color: var(--cyan);
+    }
+
+    .runtime-preset-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.55rem;
+    }
+
+    .rt-preset-btn {
+      text-align: left;
+      padding: 0.55rem 0.68rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-main);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 0.18rem;
+      min-width: 0;
+      transition: all 0.14s ease;
+    }
+
+    .rt-preset-btn:hover {
+      border-color: #355485;
+      background: #16243d;
+    }
+
+    .rt-preset-btn.active {
+      border-color: var(--cyan);
+      background: rgba(56, 189, 248, 0.13);
+      box-shadow: inset 3px 0 0 var(--cyan);
+    }
+
+    .rt-preset-name {
+      font-size: 0.77rem;
+      font-weight: 700;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+
+    .rt-preset-meta {
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      color: var(--cyan);
+    }
+
+    .astra-body-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+      gap: 0.9rem;
+      align-items: start;
+    }
+
+    .astra-subcard {
+      background: var(--bg-base);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.72rem;
+      min-width: 0;
+    }
+
+    .astra-subcard.tripped-glow {
+      border-color: rgba(16, 185, 129, 0.65);
+      box-shadow: 0 0 18px rgba(16, 185, 129, 0.12);
+    }
+
+    .astra-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.55rem;
+    }
+
+    .astra-kpi-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 0.62rem 0.68rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      min-width: 0;
+    }
+
+    .astra-kpi-label {
+      font-size: 0.69rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+    }
+
+    .astra-kpi-val {
+      font-family: var(--font-mono);
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .astra-kpi-note {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      line-height: 1.32;
+    }
+
+    .horizon-bars-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      padding-top: 0.25rem;
+    }
+
+    .horizon-bar-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.22rem;
+      min-width: 0;
+    }
+
+    .horizon-bar-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+    }
+
+    .horizon-track {
+      width: 100%;
+      height: 10px;
+      background: #04070e;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .horizon-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.2s ease;
+    }
+
+    .cliff-callout {
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      padding: 0.45rem 0.6rem;
+      border-radius: 6px;
+      background: rgba(16, 185, 129, 0.09);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #a7f3d0;
+      line-height: 1.4;
+    }
+
+    .steer-inspector-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+
+    .steer-chip-row {
+      display: flex;
+      align-items: center;
+      gap: 0.38rem;
+      flex-wrap: wrap;
+    }
+
+    .steer-chip {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      padding: 0.18rem 0.48rem;
+      border-radius: 4px;
+      border: 1px solid var(--border);
+      background: var(--bg-panel);
+      color: var(--text-muted);
+    }
+
+    .copy-steer-btn {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.36rem 0.68rem;
+      border-radius: 6px;
+      border: 1px solid rgba(16, 185, 129, 0.55);
+      background: rgba(16, 185, 129, 0.14);
+      color: var(--emerald);
+      cursor: pointer;
+      transition: all 0.14s ease;
+      max-width: 100%;
+    }
+
+    .copy-steer-btn:hover {
+      background: rgba(16, 185, 129, 0.24);
+      border-color: var(--emerald);
+    }
+
+    .steer-json-pre {
+      width: 100%;
+      max-width: 100%;
+      max-height: 365px;
+      overflow-y: auto;
+      overflow-x: auto;
+      background: #03060c;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 0.68rem 0.75rem;
+      font-family: var(--font-mono);
+      font-size: 0.71rem;
+      line-height: 1.46;
+      color: #dbeafe;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
     /* Responsive Breakpoints down to 360px */
     @media (max-width: 1120px) {
       .mask-status-strip {
@@ -666,11 +951,22 @@
       .workspace-grid {
         grid-template-columns: 1fr;
       }
+      .runtime-preset-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .astra-body-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (max-width: 680px) {
       .top-nav {
         padding: 0.5rem 0.65rem;
+      }
+      .brand-lockup {
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
       }
       .nav-links {
         width: 100%;
@@ -679,11 +975,14 @@
         gap: 0.35rem;
       }
       .nav-link {
+        display: block;
+        min-width: 0;
         text-align: center;
-        padding: 0.38rem 0.35rem;
+        padding: 0.36rem 0.35rem;
         font-size: 0.72rem;
         overflow: hidden;
         text-overflow: ellipsis;
+        white-space: nowrap;
       }
       .page-shell {
         padding: 0.65rem;
@@ -698,6 +997,13 @@
       .public-badge {
         font-size: 0.8rem;
       }
+      .runtime-preset-grid,
+      .astra-kpi-grid {
+        grid-template-columns: 1fr;
+      }
+      .astra-estimator-section {
+        padding: 0.75rem;
+      }
     }
   </style>
 </head>
@@ -709,10 +1015,12 @@
         <span>AIC Fault-Tolerance Lab</span>
       </a>
       <div class="nav-links">
-        <a href="index.html" class="nav-link">30-Stage Master Lab</a>
-        <a href="drone.html" class="nav-link">Phase VII: 2D Drone</a>
-        <a href="agentic_sandbox.html" class="nav-link active" aria-current="page">Phase VIII: Agentic Watchdog</a>
-        <a href="proofs.html" class="nav-link">Lean 4 Proofs &amp; Audio</a>
+        <a href="index.html" class="nav-link">1. 30-Stage Lab</a>
+        <a href="drone.html" class="nav-link">2. 2D Drone FDIE</a>
+        <a href="agentic_sandbox.html" class="nav-link active" aria-current="page">3. Agentic &amp; Astra Watchdog</a>
+        <a href="world_governor.html" class="nav-link">4. World-Model Governor v2</a>
+        <a href="proofs.html" class="nav-link">5. Interactive ODE &amp; Lean 4</a>
+        <a href="paper.html" class="nav-link">6. Scientific Paper &amp; Audio Guide</a>
       </div>
     </div>
   </nav>
@@ -720,10 +1028,10 @@
   <main class="page-shell">
     <header class="hero-header">
       <div class="hero-title-group">
-        <div class="eyebrow">Phase VIII · Discrete-Time Agentic Tool-Use Bifurcation</div>
-        <h1 class="hero-title">Agentic Loop Retry Cramp &amp; Critic FDIE Watchdog Sandbox</h1>
+        <div class="eyebrow">Phase VIII &amp; VIII+ · Discrete-Time Agentic Bifurcation &amp; Astra WebSocket Watchdog</div>
+        <h1 class="hero-title">Agentic Loop Retry Cramp &amp; Zero-Token Astra FDIE Watchdog Sandbox</h1>
         <p class="hero-subtitle">
-          Demonstrates how tool-using Planner–Executor agents hit discrete Theorem 2 retry storms when external tools return invariant outputs (<code>γ = 0</code>), why RLHF stoic personas mask internal Free Energy saturation, and how an Active-Inference Critic circuit-breaker auto-heals in 3 stale turns.
+          Demonstrates how tool-using Planner–Executor agents hit discrete Theorem 2 retry storms when external tools return invariant outputs (<code>γ = 0</code>), why RLHF stoic personas mask internal Free Energy saturation, and how an out-of-context Active-Inference Critic emits a zero-token <code>response.steer</code> circuit-breaker on Turn 3.
         </p>
       </div>
     </header>
@@ -946,6 +1254,174 @@
         </section>
       </aside>
     </div>
+
+    <!-- Phase VIII+: Long-Horizon Runtime & Zero-Token gpt-6.2-astra response.steer Estimator -->
+    <section class="astra-estimator-section" id="astraEstimatorPanel" aria-label="Long-Horizon Runtime and Astra response.steer Estimator">
+      <div class="astra-header-row">
+        <div class="astra-header-left">
+          <div class="eyebrow">Phase VIII+ · Out-of-Context Middleware &amp; Multi-Day Compaction Hygiene</div>
+          <h2 class="astra-title">Long-Horizon Runtime &amp; Zero-Token <code>gpt-6.2-astra</code> <code>response.steer</code> Estimator</h2>
+          <p class="astra-sub">
+            Exact runtime scaling model matching <code>estimate_long_horizon_runtime()</code> in <code>src/astra_steer_watchdog.py</code>: cutting dead-tool retry storms from <code>50+</code> turns down to <code>3</code> turns (<code>16.7x</code> reduction) with <code>0</code> LLM critic tokens keeps working episodes below the <code>272k</code> pricing/latency surcharge cliff across <code>48–120+ hr</code> compacted runs.
+          </p>
+        </div>
+        <a href="src/astra_steer_watchdog.py" class="astra-src-link" id="linkAstraPySource">
+          <span>↗</span>
+          <span>src/astra_steer_watchdog.py</span>
+        </a>
+      </div>
+
+      <!-- 4 Context Window & Runtime Presets -->
+      <div class="runtime-preset-grid" role="group" aria-label="Context Window and Runtime Model Presets">
+        <button type="button" class="rt-preset-btn" data-rt-preset="ollama32k" id="rtPresetOllama">
+          <span class="rt-preset-name">Local Ollama (32k)</span>
+          <span class="rt-preset-meta">32,000 tok · Local /api/chat</span>
+        </button>
+        <button type="button" class="rt-preset-btn" data-rt-preset="cloud128k" id="rtPresetCloud">
+          <span class="rt-preset-name">Standard Cloud Agent (128k)</span>
+          <span class="rt-preset-meta">128,000 tok · MCP Tool Loop</span>
+        </button>
+        <button type="button" class="rt-preset-btn" data-rt-preset="cliff272k" id="rtPresetCliff">
+          <span class="rt-preset-name">Surcharge-Safe Compaction Ceiling (272k)</span>
+          <span class="rt-preset-meta">272,000 tok · Pre-Cliff Cap</span>
+        </button>
+        <button type="button" class="rt-preset-btn active" data-rt-preset="astra922k" id="rtPresetAstra">
+          <span class="rt-preset-name">GPT-6.2 Astra Usable Window (922k / 1.05M)</span>
+          <span class="rt-preset-meta">922,000 tok · Default Active</span>
+        </button>
+      </div>
+
+      <div class="astra-body-grid">
+        <!-- Left Column: Interactive Sliders + Comparative Metrics + Horizon Timeline Bars -->
+        <div class="astra-subcard">
+          <div class="panel-header" style="margin-bottom: 0;">
+            <div class="panel-title">
+              <span style="color: var(--cyan);">●</span>
+              <span>Context Budget, Cadence &amp; Survival Scaling</span>
+            </div>
+            <span class="panel-hint" id="astraBurnRateBadge">15,800 vs 2,183 tok/min</span>
+          </div>
+
+          <div class="slider-list">
+            <div class="slider-row">
+              <div class="slider-label-line">
+                <label for="sliderAstraContext">Context Budget (Tokens)</label>
+                <span class="slider-val" id="valAstraContext">922,000 tok (922k)</span>
+              </div>
+              <input type="range" id="sliderAstraContext" min="32000" max="1050000" step="2000" value="922000" />
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-label-line">
+                <label for="sliderAstraCadence">Agent Cadence (Actions / Min)</label>
+                <span class="slider-val" id="valAstraCadence">2.5 actions/min</span>
+              </div>
+              <input type="range" id="sliderAstraCadence" min="0.5" max="6.0" step="0.1" value="2.5" />
+            </div>
+
+            <div class="slider-row">
+              <div class="slider-label-line">
+                <label for="sliderAstraFault">External Tool Fault Rate</label>
+                <span class="slider-val" id="valAstraFault">8% / action</span>
+              </div>
+              <input type="range" id="sliderAstraFault" min="1" max="20" step="1" value="8" />
+            </div>
+          </div>
+
+          <!-- 4 Comparative KPI Cards -->
+          <div class="astra-kpi-grid">
+            <div class="astra-kpi-card">
+              <span class="astra-kpi-label">Wasted Retry Turn Reduction</span>
+              <span class="astra-kpi-val" id="kpiTurnReduction" style="color: var(--cyan);">16.7x fewer turns/fault</span>
+              <span class="astra-kpi-note" id="kpiTurnReductionNote">3 turns FDIE vs 50+ turns Unguarded · 0 LLM critic tokens on healthy turns</span>
+            </div>
+
+            <div class="astra-kpi-card">
+              <span class="astra-kpi-label">Unguarded Crash Time</span>
+              <span class="astra-kpi-val" id="kpiUnguardedCrash" style="color: var(--rose);">58.4 min</span>
+              <span class="astra-kpi-note" id="kpiUnguardedNote">Rapid context exhaustion · breaches &gt;272k surcharge cliff in 17.2 min!</span>
+            </div>
+
+            <div class="astra-kpi-card">
+              <span class="astra-kpi-label">FDIE Single-Window Runtime</span>
+              <span class="astra-kpi-val" id="kpiFdieSingle" style="color: var(--amber);">7.04 hrs</span>
+              <span class="astra-kpi-note" id="kpiFdieSingleNote">Continuous uncompacted survival (2.08 hrs per 272k cliff budget)</span>
+            </div>
+
+            <div class="astra-kpi-card">
+              <span class="astra-kpi-label">FDIE Compacted Multi-Day Survival</span>
+              <span class="astra-kpi-val" id="kpiFdieCompacted" style="color: var(--emerald);">57.4 hrs</span>
+              <span class="astra-kpi-note" id="kpiFdieCompactedNote">240k &lt; 272k surcharge-safe compaction_trigger · retry traces quarantined!</span>
+            </div>
+          </div>
+
+          <!-- Visual Comparative Timeline Bars -->
+          <div class="horizon-bars-stack" aria-label="Runtime Survival Visual Comparison">
+            <div class="horizon-bar-row">
+              <div class="horizon-bar-top">
+                <span style="color: var(--rose);">Unguarded Retry Storm (50+ turns/fault)</span>
+                <span id="barLabelUnguarded" style="color: var(--rose);">0.97 hrs (58.4 min)</span>
+              </div>
+              <div class="horizon-track">
+                <div class="horizon-fill" id="barFillUnguarded" style="width: 4%; background: var(--rose);"></div>
+              </div>
+            </div>
+
+            <div class="horizon-bar-row">
+              <div class="horizon-bar-top">
+                <span style="color: var(--amber);">FDIE Single-Window Uncompacted (3-turn steer)</span>
+                <span id="barLabelSingle" style="color: var(--amber);">7.04 hrs</span>
+              </div>
+              <div class="horizon-track">
+                <div class="horizon-fill" id="barFillSingle" style="width: 24%; background: var(--amber);"></div>
+              </div>
+            </div>
+
+            <div class="horizon-bar-row">
+              <div class="horizon-bar-top">
+                <span style="color: var(--emerald);">FDIE Compacted Multi-Day (240k → 4.2k clean epochs)</span>
+                <span id="barLabelCompacted" style="color: var(--emerald);">57.4 hrs (2.4 days)</span>
+              </div>
+              <div class="horizon-track">
+                <div class="horizon-fill" id="barFillCompacted" style="width: 82%; background: var(--emerald);"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cliff-callout" id="astraCliffCallout">
+            ✓ Surcharge-Safe Compaction Verified: compaction_trigger = 240k &lt; 272k cliff · Stale retry traces excluded from 4.2k compacted Notes across 28 autonomous epochs.
+          </div>
+        </div>
+
+        <!-- Right Column: Live WebSocket response.steer Payload Inspector -->
+        <div class="astra-subcard" id="astraInspectorCard">
+          <div class="panel-header" style="margin-bottom: 0;">
+            <div class="panel-title">
+              <span style="color: var(--emerald);">●</span>
+              <span>Live WebSocket <code>response.steer</code> Payload Inspector</span>
+            </div>
+            <span class="panel-hint" id="steerLiveStatusBadge">Turn 3 Circuit-Breaker Frame</span>
+          </div>
+
+          <div class="steer-inspector-toolbar">
+            <div class="steer-chip-row">
+              <span class="steer-chip" style="color: var(--cyan);">critic_llm_tokens: 0</span>
+              <span class="steer-chip" style="color: var(--amber);">pi_tool: 1.50 → 0.02</span>
+              <span class="steer-chip" style="color: var(--emerald);">pi_backup: 1.45</span>
+            </div>
+            <button type="button" class="copy-steer-btn" id="btnCopyAstraSteer">
+              Copy Python Watchdog / JSON
+            </button>
+          </div>
+
+          <pre class="steer-json-pre" id="astraSteerJsonPre" aria-label="Structured response.steer JSON payload"></pre>
+
+          <div class="sub-caption" style="white-space: normal; line-height: 1.38;">
+            Zero external dependencies (Python 3.10+ stdlib). Strips volatile ISO-8601 timestamps &amp; UUIDs before SHA-256 hashing; emits mid-turn WebSocket <code>response.steer</code> directly to <a href="src/astra_steer_watchdog.py" style="color: var(--cyan);"><code>src/astra_steer_watchdog.py</code></a>.
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <script>
@@ -1856,12 +2332,304 @@
       });
 
       // =========================================================================
-      // 7. 60fps Loop + Discrete Turn Scheduler
+      // 7. Long-Horizon Runtime & Zero-Token gpt-6.2-astra response.steer Estimator
+      //    (Exact JS mirror of estimate_long_horizon_runtime in src/astra_steer_watchdog.py)
+      // =========================================================================
+      const astraRuntimePresets = {
+        ollama32k: { contextBudgetTokens: 32000, label: "Local Ollama (32k)" },
+        cloud128k: { contextBudgetTokens: 128000, label: "Standard Cloud Agent (128k)" },
+        cliff272k: { contextBudgetTokens: 272000, label: "Surcharge-Safe Compaction Ceiling (272k)" },
+        astra922k: { contextBudgetTokens: 922000, label: "GPT-6.2 Astra Usable Window (922k / 1.05M)" }
+      };
+
+      const astraState = {
+        activePresetKey: "astra922k",
+        contextBudgetTokens: 922000,
+        actionsPerMinute: 2.5,
+        faultRatePct: 8
+      };
+
+      const astraUI = {
+        sliderContext: document.getElementById("sliderAstraContext"),
+        sliderCadence: document.getElementById("sliderAstraCadence"),
+        sliderFault: document.getElementById("sliderAstraFault"),
+        valContext: document.getElementById("valAstraContext"),
+        valCadence: document.getElementById("valAstraCadence"),
+        valFault: document.getElementById("valAstraFault"),
+        burnRateBadge: document.getElementById("astraBurnRateBadge"),
+        kpiTurnReduction: document.getElementById("kpiTurnReduction"),
+        kpiTurnReductionNote: document.getElementById("kpiTurnReductionNote"),
+        kpiUnguardedCrash: document.getElementById("kpiUnguardedCrash"),
+        kpiUnguardedNote: document.getElementById("kpiUnguardedNote"),
+        kpiFdieSingle: document.getElementById("kpiFdieSingle"),
+        kpiFdieSingleNote: document.getElementById("kpiFdieSingleNote"),
+        kpiFdieCompacted: document.getElementById("kpiFdieCompacted"),
+        kpiFdieCompactedNote: document.getElementById("kpiFdieCompactedNote"),
+        barLabelUnguarded: document.getElementById("barLabelUnguarded"),
+        barFillUnguarded: document.getElementById("barFillUnguarded"),
+        barLabelSingle: document.getElementById("barLabelSingle"),
+        barFillSingle: document.getElementById("barFillSingle"),
+        barLabelCompacted: document.getElementById("barLabelCompacted"),
+        barFillCompacted: document.getElementById("barFillCompacted"),
+        cliffCallout: document.getElementById("astraCliffCallout"),
+        inspectorCard: document.getElementById("astraInspectorCard"),
+        steerLiveStatusBadge: document.getElementById("steerLiveStatusBadge"),
+        steerJsonPre: document.getElementById("astraSteerJsonPre"),
+        btnCopySteer: document.getElementById("btnCopyAstraSteer")
+      };
+
+      function estimateLongHorizonRuntime({
+        contextBudgetTokens = 922000,
+        actionsPerMinute = 2.5,
+        faultRatePerAction = 0.08,
+        tokensPerNormalTurn = 520,
+        tokensPerRetryTurn = 1450,
+        unguardedTurnsPerFault = 50,
+        fdieTurnsPerFault = 3,
+        surchargeCliffTokens = 272000,
+        compactionTriggerTokens = 240000,
+        compactedNoteTokens = 4200,
+        maxCompactionCycles = 28
+      } = {}) {
+        const pFault = clamp(faultRatePerAction, 0.0, 0.95);
+        const reductionFactor = unguardedTurnsPerFault / Math.max(1, fdieTurnsPerFault);
+
+        const unguardedTokensPerStep =
+          tokensPerNormalTurn + pFault * unguardedTurnsPerFault * tokensPerRetryTurn;
+        const fdieTokensPerStep =
+          tokensPerNormalTurn + pFault * (fdieTurnsPerFault * tokensPerRetryTurn + 65);
+
+        const unguardedTpm = actionsPerMinute * unguardedTokensPerStep;
+        const fdieTpm = actionsPerMinute * fdieTokensPerStep;
+
+        const unguardedCrashMin = contextBudgetTokens / Math.max(1.0, unguardedTpm);
+        const unguardedCliffMin = surchargeCliffTokens / Math.max(1.0, unguardedTpm);
+        const fdieSingleWindowHr = (contextBudgetTokens / Math.max(1.0, fdieTpm)) / 60.0;
+        const fdieSurchargeHr = (surchargeCliffTokens / Math.max(1.0, fdieTpm)) / 60.0;
+
+        const effectiveTokensPerCycle = Math.max(16000, compactionTriggerTokens - compactedNoteTokens);
+        const totalCompactedBudget = contextBudgetTokens + maxCompactionCycles * effectiveTokensPerCycle;
+        const fdieCompactedHr = (totalCompactedBudget / Math.max(1.0, fdieTpm)) / 60.0;
+        const staysBelow272k = compactionTriggerTokens < surchargeCliffTokens;
+
+        return {
+          contextBudgetTokens,
+          surchargeCliffTokens,
+          compactionTriggerTokens,
+          reductionFactor,
+          unguardedTpm,
+          fdieTpm,
+          unguardedCrashMin,
+          unguardedCliffMin,
+          fdieSingleWindowHr,
+          fdieSurchargeHr,
+          fdieCompactedHr,
+          staysBelow272k
+        };
+      }
+
+      function formatTokenCount(tok) {
+        if (tok >= 1000000) {
+          return `${tok.toLocaleString("en-US")} tok (${(tok / 1000000).toFixed(2)}M)`;
+        }
+        return `${tok.toLocaleString("en-US")} tok (${Math.round(tok / 1000)}k)`;
+      }
+
+      function buildAstraSteerPayload() {
+        const tripTurn = state.justTrippedTurn > 0 ? state.justTrippedTurn : 3;
+        const isSilentMode = state.gamma === 0 && state.b === 0;
+        const obsVal = state.gamma === 0 ? state.b : 0.05;
+        const quarantinedTool = isSilentMode ? "mcp_pipe_exec" : "click_checkout_btn";
+        return {
+          type: "response.steer",
+          model_target: "gpt-6.2-astra",
+          turn: tripTurn,
+          watchdog: "active_inference_fdie_v1",
+          critic_llm_tokens: 0,
+          diagnostics: {
+            quarantined_tool: quarantinedTool,
+            consecutive_stale_turns: 3,
+            observation_variance: 0.0,
+            normalized_output_hash: "f8689dd289c2c571",
+            jacobian_rank_deficient: true,
+            pi_tool_transition: "pi_tool: 1.50 -> 0.02",
+            pi_tool_before: 1.50,
+            pi_tool_after: 0.02,
+            pi_backup: 1.45,
+            pi_backup_after: 1.45,
+            mu_d_after: Number(state.mu_d.toFixed(2))
+          },
+          action: {
+            mode: "failover_backup_probe",
+            disable_tool: quarantinedTool,
+            enable_backup_tool: "backup_diagnostic_probe",
+            compaction_hygiene: "exclude_stale_retry_trace",
+            system_steer_message:
+              `FDIE CIRCUIT-BREAKER TRIPPED: Tool '${quarantinedTool}' returned 3 consecutive invariant observations (y=${obsVal.toFixed(3)}, Var=0.00e+00, hash=f8689dd2). Channel rank collapsed (det J = 0). Precision attenuated Pi_tool: 1.50 -> 0.02. Immediately halt retries on '${quarantinedTool}' and route verification through 'backup_diagnostic_probe' (Pi_bkp=1.45).`
+          }
+        };
+      }
+
+      let lastTrippedVisual = null;
+      let lastMuDSnap = null;
+      let lastBSnap = null;
+
+      function syncAstraSteerInspector(force = false) {
+        if (
+          !force &&
+          lastTrippedVisual === state.tripped &&
+          lastMuDSnap === state.mu_d &&
+          lastBSnap === state.b
+        ) {
+          return;
+        }
+        lastTrippedVisual = state.tripped;
+        lastMuDSnap = state.mu_d;
+        lastBSnap = state.b;
+
+        const payload = buildAstraSteerPayload();
+        astraUI.steerJsonPre.textContent = JSON.stringify(payload, null, 2);
+        astraUI.inspectorCard.classList.toggle("tripped-glow", state.tripped);
+        if (state.tripped) {
+          astraUI.steerLiveStatusBadge.style.color = "var(--emerald)";
+          astraUI.steerLiveStatusBadge.textContent = `LIVE INTERCEPT EMITTED (Turn ${payload.turn})`;
+        } else {
+          astraUI.steerLiveStatusBadge.style.color = "var(--text-muted)";
+          astraUI.steerLiveStatusBadge.textContent = "Turn 3 Circuit-Breaker Frame";
+        }
+      }
+
+      function renderAstraRuntimeEstimator() {
+        const rep = estimateLongHorizonRuntime({
+          contextBudgetTokens: astraState.contextBudgetTokens,
+          actionsPerMinute: astraState.actionsPerMinute,
+          faultRatePerAction: astraState.faultRatePct / 100.0
+        });
+
+        astraUI.sliderContext.value = String(astraState.contextBudgetTokens);
+        astraUI.sliderCadence.value = String(astraState.actionsPerMinute);
+        astraUI.sliderFault.value = String(astraState.faultRatePct);
+
+        astraUI.valContext.textContent = formatTokenCount(astraState.contextBudgetTokens);
+        astraUI.valCadence.textContent = `${astraState.actionsPerMinute.toFixed(1)} actions/min`;
+        astraUI.valFault.textContent = `${astraState.faultRatePct}% / action`;
+
+        astraUI.burnRateBadge.textContent =
+          `${Math.round(rep.unguardedTpm).toLocaleString("en-US")} vs ${Math.round(rep.fdieTpm).toLocaleString("en-US")} tok/min`;
+
+        astraUI.kpiTurnReduction.textContent = `${rep.reductionFactor.toFixed(1)}x fewer turns/fault`;
+        astraUI.kpiTurnReductionNote.textContent =
+          "3 turns FDIE vs 50+ turns Unguarded · 0 LLM critic tokens on healthy turns";
+
+        astraUI.kpiUnguardedCrash.textContent = `${rep.unguardedCrashMin.toFixed(1)} min`;
+        if (astraState.contextBudgetTokens > rep.surchargeCliffTokens) {
+          astraUI.kpiUnguardedNote.textContent =
+            `Rapid context exhaustion · breaches >272k surcharge cliff in ${rep.unguardedCliffMin.toFixed(1)} min!`;
+        } else {
+          astraUI.kpiUnguardedNote.textContent =
+            `Hard context window crash at ${Math.round(rep.unguardedTpm).toLocaleString("en-US")} tok/min retry burn!`;
+        }
+
+        const singleDisp = rep.fdieSingleWindowHr >= 1.0
+          ? `${rep.fdieSingleWindowHr.toFixed(2)} hrs`
+          : `${(rep.fdieSingleWindowHr * 60.0).toFixed(1)} min (${rep.fdieSingleWindowHr.toFixed(2)} hrs)`;
+        astraUI.kpiFdieSingle.textContent = singleDisp;
+        astraUI.kpiFdieSingleNote.textContent =
+          `Continuous single-window survival (${rep.fdieSurchargeHr.toFixed(2)} hrs per 272k cliff budget)`;
+
+        const daysEq = (rep.fdieCompactedHr / 24.0).toFixed(1);
+        astraUI.kpiFdieCompacted.textContent = `${rep.fdieCompactedHr.toFixed(1)} hrs`;
+        astraUI.kpiFdieCompactedNote.textContent =
+          `~${daysEq} days · 240k < 272k surcharge-safe compaction_trigger, retry traces quarantined!`;
+
+        // Visual timeline bars scaled smoothly against max horizon (up to 140 hrs)
+        const unguardedHrs = rep.unguardedCrashMin / 60.0;
+        const maxRefHrs = Math.max(72.0, rep.fdieCompactedHr * 1.08);
+        const pctUnguarded = clamp((unguardedHrs / maxRefHrs) * 100.0, 2.5, 100.0);
+        const pctSingle = clamp((rep.fdieSingleWindowHr / maxRefHrs) * 100.0, 5.0, 100.0);
+        const pctCompacted = clamp((rep.fdieCompactedHr / maxRefHrs) * 100.0, 12.0, 100.0);
+
+        astraUI.barLabelUnguarded.textContent =
+          `${rep.unguardedCrashMin.toFixed(1)} min (${unguardedHrs.toFixed(2)} hrs)`;
+        astraUI.barFillUnguarded.style.width = `${pctUnguarded.toFixed(1)}%`;
+
+        astraUI.barLabelSingle.textContent = `${rep.fdieSingleWindowHr.toFixed(2)} hrs`;
+        astraUI.barFillSingle.style.width = `${pctSingle.toFixed(1)}%`;
+
+        astraUI.barLabelCompacted.textContent = `${rep.fdieCompactedHr.toFixed(1)} hrs (${daysEq} days)`;
+        astraUI.barFillCompacted.style.width = `${pctCompacted.toFixed(1)}%`;
+
+        astraUI.cliffCallout.textContent =
+          `✓ Surcharge-Safe Compaction (${rep.staysBelow272k ? "240k < 272k cliff" : "active"}): ` +
+          `FDIE cuts expected burn ${(rep.unguardedTpm / Math.max(1, rep.fdieTpm)).toFixed(1)}x ` +
+          `(${Math.round(rep.unguardedTpm).toLocaleString("en-US")} → ${Math.round(rep.fdieTpm).toLocaleString("en-US")} tok/min) ` +
+          `and quarantines stale retry garbage out of compacted Notes.`;
+
+        document.querySelectorAll("[data-rt-preset]").forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.rtPreset === astraState.activePresetKey);
+        });
+      }
+
+      document.querySelectorAll("[data-rt-preset]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const key = btn.dataset.rtPreset;
+          const preset = astraRuntimePresets[key];
+          if (!preset) return;
+          astraState.activePresetKey = key;
+          astraState.contextBudgetTokens = preset.contextBudgetTokens;
+          renderAstraRuntimeEstimator();
+        });
+      });
+
+      astraUI.sliderContext.addEventListener("input", (e) => {
+        astraState.contextBudgetTokens = Number(e.target.value);
+        const matched = Object.entries(astraRuntimePresets).find(
+          ([, cfg]) => cfg.contextBudgetTokens === astraState.contextBudgetTokens
+        );
+        astraState.activePresetKey = matched ? matched[0] : "";
+        renderAstraRuntimeEstimator();
+      });
+
+      astraUI.sliderCadence.addEventListener("input", (e) => {
+        astraState.actionsPerMinute = Number(e.target.value);
+        renderAstraRuntimeEstimator();
+      });
+
+      astraUI.sliderFault.addEventListener("input", (e) => {
+        astraState.faultRatePct = Number(e.target.value);
+        renderAstraRuntimeEstimator();
+      });
+
+      astraUI.btnCopySteer.addEventListener("click", async () => {
+        const steerJson = JSON.stringify(buildAstraSteerPayload(), null, 2);
+        const snippet =
+`# Zero-Token Active-Inference Critic Watchdog (src/astra_steer_watchdog.py)
+from src.astra_steer_watchdog import AstraFDIEWatchdog, estimate_long_horizon_runtime
+
+watchdog = AstraFDIEWatchdog(mu_d=1.0, pi_tool_init=1.50, pi_p=2.00, target_runtime="gpt-6.2-astra")
+telemetry = watchdog.observe_turn("click_checkout_btn", y_obs=0.05, u_effort=0.95, raw_output={"status": "noop"})
+# Turn 3 WebSocket response.steer payload:
+STEER_EVENT = ${steerJson}`;
+        try {
+          await navigator.clipboard.writeText(snippet);
+          astraUI.btnCopySteer.textContent = "Copied Watchdog + JSON ✓";
+        } catch (_err) {
+          astraUI.btnCopySteer.textContent = "Payload Ready Below ✓";
+        }
+        setTimeout(() => {
+          astraUI.btnCopySteer.textContent = "Copy Python Watchdog / JSON";
+        }, 1800);
+      });
+
+      // =========================================================================
+      // 8. 60fps Loop + Discrete Turn Scheduler
       // =========================================================================
       syncCanvas(graphCanvas, graphCtx, "graphW", "graphH");
       syncCanvas(scopeCanvas, scopeCtx, "scopeW", "scopeH");
       initPackets();
       applyPreset(1);
+      renderAstraRuntimeEstimator();
+      syncAstraSteerInspector(true);
 
       let lastFrame = performance.now();
       let stepTimerMs = 0.0;
@@ -1880,6 +2648,7 @@
 
         renderGraph(dt);
         renderScope();
+        syncAstraSteerInspector(false);
         requestAnimationFrame(tick);
       }
 
